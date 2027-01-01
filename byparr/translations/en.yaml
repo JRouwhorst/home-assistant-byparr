@@ -1,0 +1,18 @@
+configuration:
+  proxy_server:
+    name: Proxy server
+    description: For example http://192.168.1.10:8888. Leave empty if you do not use a proxy.
+  proxy_username:
+    name: Proxy username
+  proxy_password:
+    name: Proxy password
+  browser_locale:
+    name: Browser language
+    description: For example en-US. Leave empty to choose it automatically.
+  browser_timezone:
+    name: Browser timezone
+    description: For example Europe/Amsterdam. Leave empty to choose it automatically.
+  log_level:
+    name: Log level
+network:
+  8191/tcp: Byparr (for Prowlarr). Do not expose it to the internet.
