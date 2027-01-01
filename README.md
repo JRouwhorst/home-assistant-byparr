@@ -24,7 +24,7 @@ You need Home Assistant OS on a 64-bit system: `aarch64`, such as a Raspberry Pi
 All options, the full Prowlarr steps and troubleshooting are on the **Documentation** tab of the app in Home Assistant. You can also [read them here](byparr/DOCS.md).
 
 > [!NOTE]
-> The app has been tested on `amd64` in Docker, outside Home Assistant. Installation through Home Assistant and use on `aarch64` have not been confirmed yet.
+> Version 3.1.1-1 has been installed through Home Assistant on a Raspberry Pi 5 (`aarch64`), where it answers test requests from Prowlarr through a proxy. On `amd64` it has only been tested in Docker, outside Home Assistant.
 
 ## Support this project
 
