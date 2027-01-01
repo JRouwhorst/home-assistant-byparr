@@ -1,5 +1,5 @@
 name: Byparr
-version: "3.1.1-1"
+version: "3.1.1-2"
 slug: byparr
 description: FlareSolverr-compatible proxy for Prowlarr, based on Byparr
 url: https://github.com/JRouwhorst/home-assistant-byparr
@@ -8,6 +8,7 @@ arch:
   - amd64
 # The Byparr image brings its own init (tini).
 init: false
+image: ghcr.io/jrouwhorst/home-assistant-byparr
 startup: application
 boot: auto
 # Browser profiles go to memory instead of the SD card or SSD.

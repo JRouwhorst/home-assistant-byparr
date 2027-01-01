@@ -51,6 +51,6 @@ The **Unsupported software** message should go away once no containers from outs
 | Every request fails when you use a proxy | Check that the proxy is running and the login details are right. Byparr looks up its public IP address through the proxy before it opens a page. |
 | One site keeps failing | The cause is probably in Byparr or the site. See the [Byparr issues](https://github.com/ThePhaseless/Byparr/issues). |
 | Memory use keeps growing | Every request starts a browser. Restart the app. |
-| Backups became much larger | Home Assistant builds this app on your own system and includes the result in its backups. |
+| Backups became much larger | Version 3.1.1-1 was built on your own system and included in backups. Update to 3.1.1-2 or later. |
 
 Remove passwords and addresses from a log before you [report an issue](https://github.com/JRouwhorst/home-assistant-byparr/issues).

@@ -16,7 +16,7 @@ Byparr is published as a Docker container. If you run it on Home Assistant OS wi
 
 ## Installation
 
-You need Home Assistant OS on a 64-bit system: `aarch64`, such as a Raspberry Pi 5, or `amd64`. The Byparr image is a download of about 1 GB.
+You need Home Assistant OS on a 64-bit system: `aarch64`, such as a Raspberry Pi 5, or `amd64`. The app is a download of about 1 GB.
 
 1. Click the **Add repository** button above. Or open the app store, choose **⋮ > Repositories** and add `https://github.com/JRouwhorst/home-assistant-byparr`.
 2. Install **Byparr**. This can take several minutes.
@@ -34,4 +34,4 @@ If this app helped you, you can optionally support the project via [PayPal](http
 
 ## License
 
-The files in this repository are available under the [MIT License](LICENSE). Byparr itself is not included here and is licensed under [GPL-3.0](https://github.com/ThePhaseless/Byparr/blob/main/LICENSE). This project is not affiliated with Byparr or Home Assistant.
+The files in this repository are available under the [MIT License](LICENSE). The published app image also contains Byparr, which is licensed under [GPL-3.0](https://github.com/ThePhaseless/Byparr/blob/main/LICENSE). See the [third-party notices](THIRD_PARTY_NOTICES.md). This project is not affiliated with Byparr or Home Assistant.
