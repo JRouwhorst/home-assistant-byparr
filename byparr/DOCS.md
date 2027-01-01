@@ -18,6 +18,8 @@ This app runs [Byparr](https://github.com/ThePhaseless/Byparr), which answers th
 3. Give the proxy a tag, for example `byparr`.
 4. Add the same tag to each indexer that needs Byparr, and test the indexer.
 
+Prowlarr tries the site directly first and only calls Byparr when it gets a Cloudflare or DDoS-Guard check. It is normal that a working indexer does not show up in the Byparr log.
+
 ## Options
 
 | Option | Description |

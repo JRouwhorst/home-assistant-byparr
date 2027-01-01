@@ -1,5 +1,7 @@
 # Byparr for Home Assistant
 
+![Byparr app logo](byparr/logo.png)
+
 [![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-0070BA?style=flat&logo=paypal)](https://www.paypal.com/donate/?hosted_button_id=3989J24TFEK9Y) [![Donate with Revolut](https://img.shields.io/badge/Donate-Revolut-191C1F?style=flat&logo=revolut)](https://revolut.me/j_rouwhorst)
 
 Run [Byparr](https://github.com/ThePhaseless/Byparr) as a regular **Home Assistant app** (formerly called an add-on) and use it in **Prowlarr** in the same way as FlareSolverr.
